@@ -1,13 +1,13 @@
 // swift-tools-version:5.9
 //
-// Lucid Engine 0.2.0: libmpv, FFmpeg and every library they use, built
+// Lucid Engine 0.3.0: libmpv, FFmpeg and every library they use, built
 // from upstream source by Vivid's pipeline at blurbery/vivid
-// 29b96e75d5f6661d74a73018fa128014284d86ea. See README.md.
+// 54c023bebff4c84a279d4afdc7af0bcd87099734. See README.md.
 
 import PackageDescription
 
 /// Release assets of this repository, built by Vivid's pipeline.
-let release = "https://github.com/blurbery/lucid-engine/releases/download/v0.2.0"
+let release = "https://github.com/blurbery/lucid-engine/releases/download/v0.3.0"
 
 /// A framework (or MoltenVK's static library) Vivid's pipeline builds. The
 /// checksum is the SHA-256 of the zip, as listed in the release's
@@ -18,11 +18,11 @@ func built(_ name: String, _ checksum: String) -> Target {
 
 let binaries: [Target] = [
     built("Libass", "a98b5c01efe7bc7b303d83c0843086fae9e968f03c7b52b2113ac0e28f36445d"),
-    built("Libavcodec", "88828e68995141a2a2bc55af33ed16b4e7f9a69ec7a214e9d73e6b4bcb921524"),
-    built("Libavdevice", "c241a1d6db3b607e7d3cc119f1cd736bbc2c76d28b9ea8d296eaa846ec1bac8a"),
-    built("Libavfilter", "a3bf2db8bd584a99bb58ce7a60a55f6b51001781dd151a35fbd5702b647ff5a2"),
-    built("Libavformat", "518949709d7d197e73941d0967e445f0e7d7d6346b0091c1e765e8536141621b"),
-    built("Libavutil", "845145378d316e46ba7849c1018bd7aa46eec86c16a9f0ac87533636bd0a0355"),
+    built("Libavcodec", "001e011bb15f024afe31bffc0e41aa1a85f256eb0a35877d8c1a4785a417f7db"),
+    built("Libavdevice", "a0eba61374684b18f7242c4ce80042dffe97b75310ccbe3fd258aa46af825e0d"),
+    built("Libavfilter", "f433f2e2849ab0c2838ed1670f6fb5b07e6edcda6aa69dd06b6b7454bb39e3f5"),
+    built("Libavformat", "6eacbf27ec14d9f662ea91a703c63aa08825eecd0725bed47c2887c5ae37cb79"),
+    built("Libavutil", "e0c4344b943f337ecef38ae5f680e8a3017d6f0e612a8b743f4a5a683de2a98f"),
     built("Libbluray", "ac5ad1d89a1faa4f67b41fedf8bf8bde1189bc68fc78094a594c3f52fb1c8fdd"),
     built("Libdav1d", "364cd65dabc5a3c5a58f137b82773b9c30cba05181ea58a65abec0d5e3191875"),
     built("Libdovi", "731f0052253b52047ce94f9ecddefc81001a49c059c31cd9d45a5a9f4897cbd3"),
@@ -32,8 +32,8 @@ let binaries: [Target] = [
     built("Libmpv", "2073f2a14cbfc6f7c2a0c346f5e60d5660286319eb8c7a1391a5fab952ec781e"),
     built("Libplacebo", "c2d1af5f633e841ee30865c8f474829b66255f577f82820eb405c3c78adb7023"),
     built("Libshaderc_combined", "94c2b42ef1b3bb82b5537da5395c294b7c648cb8070e5d1804e32f8803100cb7"),
-    built("Libswresample", "e3342fced61539b00770ffb7de9e7a6c1967180b4f25796cda4a6be504639883"),
-    built("Libswscale", "dbee40df00d4c1a15d160fd753da4eec9224a9a424f5b5cc7d173f991bd328f0"),
+    built("Libswresample", "a61f06e327178680abbf3ce0ae7d0f4f78363f66ddedf7eda322dd670ead182c"),
+    built("Libswscale", "5090e54645f772ae951758a9837ba21667318f5a210e37381a832a6643b77780"),
     built("Libuavs3d", "208fc6ea5919c2642a544eac8081fa553f1c91e725d5a70414024bbb20dc21c4"),
     built("Libuchardet", "24883f9146b076ceafe747710cdc5fcf5aec6c2472d327c954404f404b6253fd"),
     built("Libunibreak", "7df693945c8ffa6d7f745af6a97f4bcced640feee153d7066fd41f505389322d"),

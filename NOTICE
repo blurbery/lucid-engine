@@ -1,13 +1,15 @@
-Lucid Engine 0.2.0
+Lucid Engine 0.3.0
 ==================
 
 The libraries in this package, their versions and licences. Each licence text
-is in LICENSES/, taken from the upstream source at the commit given here.
+is in LICENSES/: a library's from its upstream source at the commit given here,
+a Go module's from its module zip at the version given here (checked against
+go.sum), Go's from the pinned toolchain and Vivid's from Vivid's repository.
 
 Built from upstream source by Vivid's pipeline
 ----------------------------------------------
 
-Pipeline: https://github.com/blurbery/vivid/tree/29b96e75d5f6661d74a73018fa128014284d86ea/engine
+Pipeline: https://github.com/blurbery/vivid/tree/54c023bebff4c84a279d4afdc7af0bcd87099734/engine
 Every library below is built from its upstream source. Vivid's patches are in
 engine/patches at that commit. Vivid's own patches are licensed like the
 library they patch: LGPL-2.1-or-later for mpv, FFmpeg and libbluray, ISC for
@@ -210,7 +212,7 @@ Silo direct engine (VDC, the SiloDirect product)
 VDC 1.0.0 is a dynamic framework, separate from the libraries above and
 not linked with them. It is Vivid's wrapper around the shunpike module, written
 in Go and built with go1.27.4 from
-https://github.com/blurbery/vivid/tree/29b96e75d5f6661d74a73018fa128014284d86ea/engine/silodirect
+https://github.com/blurbery/vivid/tree/54c023bebff4c84a279d4afdc7af0bcd87099734/engine/silodirect
 
 Vivid's wrapper (VDC)
   Licence: GPL-3.0-only with Vivid's Apple distribution permission, like Vivid
@@ -218,9 +220,14 @@ Vivid's wrapper (VDC)
     LICENSES/SiloDirect/vivid/LICENSE-APPLE-EXCEPTION
   It is Vivid's own code and holds no copy of a module's source: every module
   below is a pinned dependency, linked into the framework unchanged.
+  The files those texts mention (THIRD_PARTY_NOTICES.md and the app's bundled
+  licences) are in Vivid's repository at the commit above:
+  https://github.com/blurbery/vivid/tree/54c023bebff4c84a279d4afdc7af0bcd87099734
 
 Go modules linked into VDC, at the versions engine/silodirect/go.mod and go.sum
-pin, each with its texts under LICENSES/SiloDirect/<module>/:
+pin, each with its texts under LICENSES/SiloDirect/<module>/. shunpike's own NOTICE,
+kept unchanged, also lists modules of shunpike's Linux build; those not named
+here are not linked into VDC.
 
 github.com/darthShadow/shunpike v0.2.0
   Licence: BSD-3-Clause
@@ -305,7 +312,7 @@ golang.org/x/time v0.16.0
   Texts: LICENSES/SiloDirect/golang.org/x/time/LICENSE,
     LICENSES/SiloDirect/golang.org/x/time/PATENTS
 gvisor.dev/gvisor v0.0.0-20261117040555-0303b2605d5e
-  Licence: Apache-2.0
+  Licence: Apache-2.0, with MIT and BSD-3-Clause for some files
   Text: LICENSES/SiloDirect/gvisor.dev/gvisor/LICENSE
 
 Go standard library and runtime 1.27.4
