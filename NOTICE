@@ -1,4 +1,4 @@
-Lucid Engine 0.3.0
+Lucid Engine 0.4.0
 ==================
 
 The libraries in this package, their versions and licences. Each licence text
@@ -9,20 +9,20 @@ go.sum), Go's from the pinned toolchain and Vivid's from Vivid's repository.
 Built from upstream source by Vivid's pipeline
 ----------------------------------------------
 
-Pipeline: https://github.com/blurbery/vivid/tree/54c023bebff4c84a279d4afdc7af0bcd87099734/engine
+Pipeline: https://github.com/blurbery/vivid/tree/06e02d8396a1036054132d065953acf16a885f1c/engine
 Every library below is built from its upstream source. Vivid's patches are in
 engine/patches at that commit. Vivid's own patches are licensed like the
-library they patch: LGPL-2.1-or-later for mpv, FFmpeg and libbluray, ISC for
-libass, MIT for libdovi and BSD-3-Clause for uavs3d. mpv patch 0001 and
-libass patches 0001 and 0002 are upstream changes, unchanged.
+library they patch: LGPL-2.1-or-later for mpv and FFmpeg, ISC for libass,
+MIT for libdovi and BSD-3-Clause for uavs3d. mpv patch 0001 and libass
+patches 0001 and 0002 are upstream changes, unchanged.
 
 mpv (Libmpv)
   Version: v0.41.0
   Commit: 41f6a645068483470267271e1d09966ca3b9f413
   Source: https://github.com/mpv-player/mpv
   Licence: LGPL-2.1-or-later (built with -Dgpl=false)
-  Patches: upstream 0001, unchanged; Vivid's 0002, 0010 to 0016, 0020 to 0025
-    and 0040 (LGPL-2.1-or-later)
+  Patches: upstream 0001, unchanged; Vivid's 0002, 0010 to 0025 and 0040
+    (LGPL-2.1-or-later)
   Texts: LICENSES/mpv/LICENSE.LGPL, LICENSES/mpv/Copyright
 
 FFmpeg (Libavcodec, Libavdevice, Libavfilter,
@@ -107,56 +107,6 @@ libunibreak (Libunibreak)
   Licence: Zlib
   Text: LICENSES/libunibreak/LICENCE
 
-Little CMS (lcms2)
-  Version: 2.17 (tag lcms2.17)
-  Commit: 5176347635785e53ee5cee92328f76fda766ecc6
-  Source: https://github.com/mm2/Little-CMS
-  Licence: MIT
-  Text: LICENSES/lcms2/LICENSE
-
-shaderc (Libshaderc_combined)
-  Version: 2025.5 (tag v2025.5)
-  Commit: c4b0af6c3664cd8b33ffddf452514e02a173b4d6
-  Source: https://github.com/google/shaderc
-  Licence: Apache-2.0
-  Text: LICENSES/shaderc/LICENSE
-  Contains, at the revisions in its DEPS file:
-    glslang 7a47e2531cb334982b2a2dd8513dca0a3de4373d
-      https://github.com/KhronosGroup/glslang
-      BSD-3-Clause, BSD-2-Clause, MIT, Apache-2.0 and other terms, as its
-        licence file gives them: LICENSES/shaderc/glslang/LICENSE.txt
-    SPIRV-Tools 262bdab48146c937467f826699a40da0fdfc0f1a
-      https://github.com/KhronosGroup/SPIRV-Tools
-      Apache-2.0: LICENSES/shaderc/SPIRV-Tools/LICENSE
-    SPIRV-Headers b824a462d4256d720bebb40e78b9eb8f78bbb305
-      https://github.com/KhronosGroup/SPIRV-Headers
-      MIT (Khronos terms): LICENSES/shaderc/SPIRV-Headers/LICENSE
-
-MoltenVK (MoltenVK)
-  Version: 1.4.1 (tag v1.4.1)
-  Commit: db445ff2042d9ce348c439ad8451112f354b8d2a
-  Source: https://github.com/KhronosGroup/MoltenVK
-  Licence: Apache-2.0
-  Text: LICENSES/MoltenVK/LICENSE
-  Contains, at the revisions in its ExternalRevisions folder:
-    cereal a56bad8bbb770ee266e930c95d37fff2a5be7fea
-      https://github.com/USCiLab/cereal
-      BSD-3-Clause: LICENSES/MoltenVK/cereal/LICENSE
-    Vulkan-Headers 6aefb8eb95c8e170d0805fd0f2d02832ec1e099a
-      https://github.com/KhronosGroup/Vulkan-Headers
-      Apache-2.0 OR MIT (MIT used):
-        LICENSES/MoltenVK/Vulkan-Headers/LICENSE.md,
-        LICENSES/MoltenVK/Vulkan-Headers/MIT.txt
-    SPIRV-Cross adec7acbf41a988713cdb85f93f26c8ca5ea863e
-      https://github.com/KhronosGroup/SPIRV-Cross
-      Apache-2.0: LICENSES/MoltenVK/SPIRV-Cross/LICENSE
-    SPIRV-Tools 262bdab48146c937467f826699a40da0fdfc0f1a
-      https://github.com/KhronosGroup/SPIRV-Tools
-      Apache-2.0: LICENSES/MoltenVK/SPIRV-Tools/LICENSE
-    SPIRV-Headers b824a462d4256d720bebb40e78b9eb8f78bbb305
-      https://github.com/KhronosGroup/SPIRV-Headers
-      MIT (Khronos terms): LICENSES/MoltenVK/SPIRV-Headers/LICENSE
-
 libplacebo (Libplacebo)
   Version: 7.351.0 (tag v7.351.0)
   Commit: 3188549fba13bbdf3a5a98de2a38c2e71f04e21e
@@ -187,17 +137,6 @@ uavs3d (Libuavs3d)
   Patches: Vivid's 0001 (BSD-3-Clause)
   Text: LICENSES/uavs3d/COPYING
 
-libbluray (Libbluray)
-  Version: 1.4.0 (release tarball of tag 1.4.0)
-  Commit: 9f07fbb2077be7a40b062bcf2463a9941c2a3b13
-  Source: https://code.videolan.org/videolan/libbluray
-  Licence: LGPL-2.1-or-later
-  Patches: Vivid's 0001 (LGPL-2.1-or-later)
-  Text: LICENSES/libbluray/COPYING
-  Contains libudfread 1.2.0 (its contrib/libudfread submodule,
-  https://code.videolan.org/videolan/libudfread), LGPL-2.1-or-later:
-  LICENSES/libbluray/libudfread/COPYING
-
 uchardet (Libuchardet)
   Version: 0.0.8 (release tarball of tag v0.0.8)
   Commit: ae6302a016088ad07177f86d417b20010053632b
@@ -212,7 +151,7 @@ Silo direct engine (VDC, the SiloDirect product)
 VDC 1.0.0 is a dynamic framework, separate from the libraries above and
 not linked with them. It is Vivid's wrapper around the shunpike module, written
 in Go and built with go1.27.4 from
-https://github.com/blurbery/vivid/tree/54c023bebff4c84a279d4afdc7af0bcd87099734/engine/silodirect
+https://github.com/blurbery/vivid/tree/06e02d8396a1036054132d065953acf16a885f1c/engine/silodirect
 
 Vivid's wrapper (VDC)
   Licence: GPL-3.0-only with Vivid's Apple distribution permission, like Vivid
@@ -222,14 +161,14 @@ Vivid's wrapper (VDC)
   below is a pinned dependency, linked into the framework unchanged.
   The files those texts mention (THIRD_PARTY_NOTICES.md and the app's bundled
   licences) are in Vivid's repository at the commit above:
-  https://github.com/blurbery/vivid/tree/54c023bebff4c84a279d4afdc7af0bcd87099734
+  https://github.com/blurbery/vivid/tree/06e02d8396a1036054132d065953acf16a885f1c
 
 Go modules linked into VDC, at the versions engine/silodirect/go.mod and go.sum
 pin, each with its texts under LICENSES/SiloDirect/<module>/. shunpike's own NOTICE,
 kept unchanged, also lists modules of shunpike's Linux build; those not named
 here are not linked into VDC.
 
-github.com/darthShadow/shunpike v0.2.0
+github.com/darthShadow/shunpike v0.2.1
   Licence: BSD-3-Clause
   Texts: LICENSES/SiloDirect/github.com/darthShadow/shunpike/LICENSE,
     LICENSES/SiloDirect/github.com/darthShadow/shunpike/NOTICE
