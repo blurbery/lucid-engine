@@ -6,13 +6,13 @@ It is [libmpv](https://mpv.io) and [FFmpeg](https://ffmpeg.org) with every libra
 It is the engine inside [Vivid](https://github.com/blurbery/vivid), an Apple media client by blurbery, and any app can use it.
 
 <!-- BEGIN GENERATED: release -->
-The current release is **0.5.0**:
+The current release is **0.5.1**:
 
 ```swift
-.package(url: "https://github.com/blurbery/lucid-engine", exact: "0.5.0")
+.package(url: "https://github.com/blurbery/lucid-engine", exact: "0.5.1")
 ```
 
-It is built from [`blurbery/vivid` at `35097c8`](https://github.com/blurbery/vivid/tree/35097c8f5816220979f849d7f0ef1350c3a76504/engine).
+It is built from [`blurbery/vivid` at `d1a708a`](https://github.com/blurbery/vivid/tree/d1a708aa6a369bebd456a56cc04333aec17da7db/engine).
 <!-- END GENERATED: release -->
 
 ## Why use it

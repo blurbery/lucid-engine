@@ -1,4 +1,4 @@
-Lucid Engine 0.5.0
+Lucid Engine 0.5.1
 ==================
 
 The libraries in this package, their versions and licences. Each licence text
@@ -9,7 +9,7 @@ go.sum), Go's from the pinned toolchain and Vivid's from Vivid's repository.
 Built from upstream source by Vivid's pipeline
 ----------------------------------------------
 
-Pipeline: https://github.com/blurbery/vivid/tree/35097c8f5816220979f849d7f0ef1350c3a76504/engine
+Pipeline: https://github.com/blurbery/vivid/tree/d1a708aa6a369bebd456a56cc04333aec17da7db/engine
 Every library below is built from its upstream source. Vivid's patches are in
 engine/patches at that commit. Vivid's own patches are licensed like the
 library they patch: LGPL-2.1-or-later for mpv and FFmpeg, ISC for libass,
@@ -21,18 +21,19 @@ mpv (Libmpv)
   Commit: 41f6a645068483470267271e1d09966ca3b9f413
   Source: https://github.com/mpv-player/mpv
   Licence: LGPL-2.1-or-later (built with -Dgpl=false)
-  Patches: upstream 0001, unchanged; Vivid's 0002, 0010 to 0026, 0040 and 0050
-    (LGPL-2.1-or-later)
+  Patches: upstream 0001, unchanged; Vivid's 0002, 0010 to 0027, 0040 and 0050
+    to 0052 (LGPL-2.1-or-later)
   Texts: LICENSES/mpv/LICENSE.LGPL, LICENSES/mpv/Copyright
 
 FFmpeg (Libavcodec, Libavdevice, Libavfilter,
 Libavformat, Libavutil, Libswresample, Libswscale)
-  Version: n8.0.1
-  Commit: 894da5ca7d742e4429ffb2af534fcda0103ef593
+  Version: n8.0.4
+  Commit: 254f19d922331abe208bd4f0b7df0fb0d493fd4a
   Source: https://github.com/FFmpeg/FFmpeg
   Licence: LGPL-2.1-or-later (built without --enable-gpl, --enable-version3 or
     OpenSSL; TLS through Apple's Secure Transport)
-  Patches: Vivid's 0001, 0002 and 0010 to 0012 (LGPL-2.1-or-later)
+  Patches: upstream 0003 and 0004, unchanged; Vivid's 0001, 0002 and 0010 to
+    0012 (LGPL-2.1-or-later)
   Texts: LICENSES/FFmpeg/LICENSE.md, LICENSES/FFmpeg/COPYING.LGPLv2.1
   This software is based in part on the work of the Independent JPEG Group.
 
@@ -41,7 +42,7 @@ libass (Libass)
   Commit: 4a05d8127f525943ebf45fdc6497c9e665947f0d
   Source: https://github.com/libass/libass
   Licence: ISC
-  Patches: upstream 0001 and 0002, unchanged; Vivid's 0010 (ISC)
+  Patches: upstream 0001 and 0002, unchanged; Vivid's 0010 and 0011 (ISC)
   Text: LICENSES/libass/COPYING
 
 dav1d (Libdav1d)
@@ -77,12 +78,12 @@ libdovi, the C API of the dolby_vision crate (Libdovi)
   own dependencies are listed in the Rust toolchain's COPYRIGHT files.
 
 FreeType (Libfreetype)
-  Version: 2.12.1 (tag VER-2-12-1)
-  Commit: e8ebfe988b5f57bfb9a3ecb13c70d9791bce9ecf
+  Version: 2.14.3 (tag VER-2-14-3)
+  Commit: 0a0221a1347e2f1e07c395263540026e9a0aa7c7
   Source: https://github.com/freetype/freetype
   Licence: FTL (FreeType is FTL OR GPL-2.0-or-later; FTL is used)
   Texts: LICENSES/FreeType/LICENSE.TXT, LICENSES/FreeType/FTL.TXT
-  Portions of this software are copyright (c) 2022 The FreeType Project
+  Portions of this software are copyright (c) 2026 The FreeType Project
   (www.freetype.org). All rights reserved.
 
 GNU FriBidi (Libfribidi)
@@ -151,7 +152,7 @@ Silo direct engine (VDC, the SiloDirect product)
 VDC 1.0.0 is a dynamic framework, separate from the libraries above and
 not linked with them. It is Vivid's wrapper around the shunpike module, written
 in Go and built with go1.27.4 from
-https://github.com/blurbery/vivid/tree/35097c8f5816220979f849d7f0ef1350c3a76504/engine/silodirect
+https://github.com/blurbery/vivid/tree/d1a708aa6a369bebd456a56cc04333aec17da7db/engine/silodirect
 
 Vivid's wrapper (VDC)
   Licence: GPL-3.0-only with Vivid's Apple distribution permission, like Vivid
@@ -161,7 +162,7 @@ Vivid's wrapper (VDC)
   below is a pinned dependency, linked into the framework unchanged.
   The files those texts mention (THIRD_PARTY_NOTICES.md and the app's bundled
   licences) are in Vivid's repository at the commit above:
-  https://github.com/blurbery/vivid/tree/35097c8f5816220979f849d7f0ef1350c3a76504
+  https://github.com/blurbery/vivid/tree/d1a708aa6a369bebd456a56cc04333aec17da7db
 
 Go modules linked into VDC, at the versions engine/silodirect/go.mod and go.sum
 pin, each with its texts under LICENSES/SiloDirect/<module>/. shunpike's own NOTICE,
