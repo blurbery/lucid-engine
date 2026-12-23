@@ -2,7 +2,7 @@ Lucid Engine Swift package
 ==========================
 
 The files of this repository that are not third-party (Package.swift, the
-Sources folder, README.md and NOTICE) are copyright blurbery and are
+Sources, docs and Examples folders, README.md and NOTICE) are copyright blurbery and are
 licensed under the GNU Lesser General Public License, version 2.1 or (at
 your option) any later version (LGPL-2.1-or-later). The text of version 2.1
 follows.
