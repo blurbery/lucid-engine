@@ -34,7 +34,7 @@ All of mpv v0.41.0's own options that apply to iOS and tvOS are there too; see t
 | --- | --- | --- | --- | --- |
 | `ao-avfoundation-manage-audio-session` | `yes`, `no` | `yes` | no | Lets the engine configure, activate and deactivate `AVAudioSession`. Use `no` if your app does |
 | `ao-avfoundation-accept-compressed` | `yes`, `no` | `yes` | no | Allows AC-3 and E-AC-3 passthrough. `audio-spdif` must also be set |
-| `ao-avfoundation-max-lookahead` | 0 to 10 s | `0` (off) | no | tvOS only. Limits how far decoded audio runs ahead, for AirPlay |
+| `ao-avfoundation-max-lookahead` | 0 to 10 s | `0` (off) | no | tvOS only. Limits how far decoded audio runs ahead, for AirPlay. Since 0.5.2 the audio clock also waits for the first sound, which keeps HomePods in sync |
 | `ao-avfoundation-compressed-lead` | 1 to 30 s | `8` | no | Passthrough audio kept ahead of the clock |
 | `ao-avfoundation-compressed-buffer` | 0.5 to 2 s | `2` | no | Passthrough audio queued before starting |
 | `ao-avfoundation-compressed-start-grace` | 1 to 30 s | `2` | no | Wait before a stuck passthrough start is retried, then dropped to PCM |

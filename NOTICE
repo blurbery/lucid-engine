@@ -1,4 +1,4 @@
-Lucid Engine 0.5.1
+Lucid Engine 0.5.2
 ==================
 
 The libraries in this package, their versions and licences. Each licence text
@@ -9,7 +9,7 @@ go.sum), Go's from the pinned toolchain and Vivid's from Vivid's repository.
 Built from upstream source by Vivid's pipeline
 ----------------------------------------------
 
-Pipeline: https://github.com/blurbery/vivid/tree/d1a708aa6a369bebd456a56cc04333aec17da7db/engine
+Pipeline: https://github.com/blurbery/vivid/tree/554402301db2c1086da6646b457e85abbf95fe89/engine
 Every library below is built from its upstream source. Vivid's patches are in
 engine/patches at that commit. Vivid's own patches are licensed like the
 library they patch: LGPL-2.1-or-later for mpv and FFmpeg, ISC for libass,
@@ -22,7 +22,7 @@ mpv (Libmpv)
   Source: https://github.com/mpv-player/mpv
   Licence: LGPL-2.1-or-later (built with -Dgpl=false)
   Patches: upstream 0001, unchanged; Vivid's 0002, 0010 to 0027, 0040 and 0050
-    to 0052 (LGPL-2.1-or-later)
+    to 0053 (LGPL-2.1-or-later)
   Texts: LICENSES/mpv/LICENSE.LGPL, LICENSES/mpv/Copyright
 
 FFmpeg (Libavcodec, Libavdevice, Libavfilter,
@@ -152,7 +152,7 @@ Silo direct engine (VDC, the SiloDirect product)
 VDC 1.0.0 is a dynamic framework, separate from the libraries above and
 not linked with them. It is Vivid's wrapper around the shunpike module, written
 in Go and built with go1.27.4 from
-https://github.com/blurbery/vivid/tree/d1a708aa6a369bebd456a56cc04333aec17da7db/engine/silodirect
+https://github.com/blurbery/vivid/tree/554402301db2c1086da6646b457e85abbf95fe89/engine/silodirect
 
 Vivid's wrapper (VDC)
   Licence: GPL-3.0-only with Vivid's Apple distribution permission, like Vivid
@@ -162,7 +162,7 @@ Vivid's wrapper (VDC)
   below is a pinned dependency, linked into the framework unchanged.
   The files those texts mention (THIRD_PARTY_NOTICES.md and the app's bundled
   licences) are in Vivid's repository at the commit above:
-  https://github.com/blurbery/vivid/tree/d1a708aa6a369bebd456a56cc04333aec17da7db
+  https://github.com/blurbery/vivid/tree/554402301db2c1086da6646b457e85abbf95fe89
 
 Go modules linked into VDC, at the versions engine/silodirect/go.mod and go.sum
 pin, each with its texts under LICENSES/SiloDirect/<module>/. shunpike's own NOTICE,

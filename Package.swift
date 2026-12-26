@@ -1,13 +1,13 @@
 // swift-tools-version:5.9
 //
-// Lucid Engine 0.5.1: libmpv, FFmpeg and every library they use, built
+// Lucid Engine 0.5.2: libmpv, FFmpeg and every library they use, built
 // from upstream source by Vivid's pipeline at blurbery/vivid
-// d1a708aa6a369bebd456a56cc04333aec17da7db. See README.md.
+// 554402301db2c1086da6646b457e85abbf95fe89. See README.md.
 
 import PackageDescription
 
 /// Release assets of this repository, built by Vivid's pipeline.
-let release = "https://github.com/blurbery/lucid-engine/releases/download/v0.5.1"
+let release = "https://github.com/blurbery/lucid-engine/releases/download/v0.5.2"
 
 /// A framework Vivid's pipeline builds. The checksum is the SHA-256 of the
 /// zip, as listed in the release's `SHA256SUMS`.
@@ -27,7 +27,7 @@ let binaries: [Target] = [
     built("Libfreetype", "75994efdbd2470d188f2efdc7e36e825bbf1c55e4497792907bc2ac7f8f0b948"),
     built("Libfribidi", "c273ccf00d36e9197cad74dd930e95cb2043755d9777ac38ff1c32ced471cba6"),
     built("Libharfbuzz", "fe6cd6ea684167ba9a1f3371247acfb4da487b9ecd5634163c0359b003482d8d"),
-    built("Libmpv", "46f127457bddc5cad13b6a7cf63bb3fed23abcdbd136818a63bf683f3875efdb"),
+    built("Libmpv", "ea7ca9afe4ad898955bb1ce846155af1c9938efa2a5510315725e4a811b8cb21"),
     built("Libplacebo", "8dadd4a49164854dbb4971614205ce570709d2ffb4ef1d3aa50ddd3a848cee5d"),
     built("Libswresample", "c18fdb9496b43fc30053df9b144656debcad77a7243cf25525607d79be6a2c9e"),
     built("Libswscale", "3c6b6e9e0b97ec1cf1e65653fdbf19491f940e574a2d55247aa4107270f036d2"),
