@@ -1,4 +1,4 @@
-Lucid Engine 0.5.2
+Lucid Engine 0.5.3
 ==================
 
 The libraries in this package, their versions and licences. Each licence text
@@ -9,12 +9,13 @@ go.sum), Go's from the pinned toolchain and Vivid's from Vivid's repository.
 Built from upstream source by Vivid's pipeline
 ----------------------------------------------
 
-Pipeline: https://github.com/blurbery/vivid/tree/554402301db2c1086da6646b457e85abbf95fe89/engine
+Pipeline: https://github.com/blurbery/vivid/tree/0820d24fddd4f5f861d5c688bb137095e951c9c5/engine
 Every library below is built from its upstream source. Vivid's patches are in
 engine/patches at that commit. Vivid's own patches are licensed like the
 library they patch: LGPL-2.1-or-later for mpv and FFmpeg, ISC for libass,
-MIT for libdovi and BSD-3-Clause for uavs3d. mpv patch 0001 and libass
-patches 0001 and 0002 are upstream changes, unchanged.
+MIT for libdovi, BSD-3-Clause for uavs3d and FTL for FreeType. mpv patch
+0001, FFmpeg patches 0003 and 0004, libass patches 0001 and 0002 and FreeType
+patches 0001 to 0015 are upstream changes, unchanged.
 
 mpv (Libmpv)
   Version: v0.41.0
@@ -42,7 +43,7 @@ libass (Libass)
   Commit: 4a05d8127f525943ebf45fdc6497c9e665947f0d
   Source: https://github.com/libass/libass
   Licence: ISC
-  Patches: upstream 0001 and 0002, unchanged; Vivid's 0010 and 0011 (ISC)
+  Patches: upstream 0001 and 0002, unchanged; Vivid's 0010 to 0012 (ISC)
   Text: LICENSES/libass/COPYING
 
 dav1d (Libdav1d)
@@ -78,10 +79,11 @@ libdovi, the C API of the dolby_vision crate (Libdovi)
   own dependencies are listed in the Rust toolchain's COPYRIGHT files.
 
 FreeType (Libfreetype)
-  Version: 2.14.3 (tag VER-2-14-3)
-  Commit: 0a0221a1347e2f1e07c395263540026e9a0aa7c7
+  Version: 2.15.0 (tag VER-2-15-0)
+  Commit: 37515cf56ba3349656049edbed89ffc6f6466f2d
   Source: https://github.com/freetype/freetype
   Licence: FTL (FreeType is FTL OR GPL-2.0-or-later; FTL is used)
+  Patches: upstream 0001 to 0015, unchanged; Vivid's 0020 (FTL)
   Texts: LICENSES/FreeType/LICENSE.TXT, LICENSES/FreeType/FTL.TXT
   Portions of this software are copyright (c) 2026 The FreeType Project
   (www.freetype.org). All rights reserved.
@@ -152,7 +154,7 @@ Silo direct engine (VDC, the SiloDirect product)
 VDC 1.0.0 is a dynamic framework, separate from the libraries above and
 not linked with them. It is Vivid's wrapper around the shunpike module, written
 in Go and built with go1.27.4 from
-https://github.com/blurbery/vivid/tree/554402301db2c1086da6646b457e85abbf95fe89/engine/silodirect
+https://github.com/blurbery/vivid/tree/0820d24fddd4f5f861d5c688bb137095e951c9c5/engine/silodirect
 
 Vivid's wrapper (VDC)
   Licence: GPL-3.0-only with Vivid's Apple distribution permission, like Vivid
@@ -162,7 +164,7 @@ Vivid's wrapper (VDC)
   below is a pinned dependency, linked into the framework unchanged.
   The files those texts mention (THIRD_PARTY_NOTICES.md and the app's bundled
   licences) are in Vivid's repository at the commit above:
-  https://github.com/blurbery/vivid/tree/554402301db2c1086da6646b457e85abbf95fe89
+  https://github.com/blurbery/vivid/tree/0820d24fddd4f5f861d5c688bb137095e951c9c5
 
 Go modules linked into VDC, at the versions engine/silodirect/go.mod and go.sum
 pin, each with its texts under LICENSES/SiloDirect/<module>/. shunpike's own NOTICE,

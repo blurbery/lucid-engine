@@ -1,13 +1,13 @@
 // swift-tools-version:5.9
 //
-// Lucid Engine 0.5.2: libmpv, FFmpeg and every library they use, built
+// Lucid Engine 0.5.3: libmpv, FFmpeg and every library they use, built
 // from upstream source by Vivid's pipeline at blurbery/vivid
-// 554402301db2c1086da6646b457e85abbf95fe89. See README.md.
+// 0820d24fddd4f5f861d5c688bb137095e951c9c5. See README.md.
 
 import PackageDescription
 
 /// Release assets of this repository, built by Vivid's pipeline.
-let release = "https://github.com/blurbery/lucid-engine/releases/download/v0.5.2"
+let release = "https://github.com/blurbery/lucid-engine/releases/download/v0.5.3"
 
 /// A framework Vivid's pipeline builds. The checksum is the SHA-256 of the
 /// zip, as listed in the release's `SHA256SUMS`.
@@ -16,7 +16,7 @@ func built(_ name: String, _ checksum: String) -> Target {
 }
 
 let binaries: [Target] = [
-    built("Libass", "ba8c9a80b8d47c30d152a8debb4012d097daf233146d7fa2531b022479463660"),
+    built("Libass", "8369a15cdef1ca88be7818f6289da590d1ffaefaecd895893ff937bd3df0ee46"),
     built("Libavcodec", "c7c92deb5fe9c0f67ff0551daa367ed5bde033bc9e520fe12bdad12795e600e6"),
     built("Libavdevice", "3b2257840d326144e8732d0fc8f9c8761a4a461f74a9b6a5f6897a9b50e431d7"),
     built("Libavfilter", "d468d141b0e4e070b59f3580f311f90e173228175ea8c9775bdc28fe90cdecfc"),
@@ -24,7 +24,7 @@ let binaries: [Target] = [
     built("Libavutil", "5e0dbe141bdfced7790eeeae705806405e49b40d428b9b35c9f5a7d71e3a2515"),
     built("Libdav1d", "364cd65dabc5a3c5a58f137b82773b9c30cba05181ea58a65abec0d5e3191875"),
     built("Libdovi", "731f0052253b52047ce94f9ecddefc81001a49c059c31cd9d45a5a9f4897cbd3"),
-    built("Libfreetype", "75994efdbd2470d188f2efdc7e36e825bbf1c55e4497792907bc2ac7f8f0b948"),
+    built("Libfreetype", "00e0d1cf540bc758d0f945c042ccbaae1408a556d4291ec18ce54308b08916e4"),
     built("Libfribidi", "c273ccf00d36e9197cad74dd930e95cb2043755d9777ac38ff1c32ced471cba6"),
     built("Libharfbuzz", "fe6cd6ea684167ba9a1f3371247acfb4da487b9ecd5634163c0359b003482d8d"),
     built("Libmpv", "ea7ca9afe4ad898955bb1ce846155af1c9938efa2a5510315725e4a811b8cb21"),
@@ -88,6 +88,7 @@ let package = Package(
                 .linkedLibrary("bz2"),
                 .linkedLibrary("iconv"),
                 .linkedLibrary("xml2"),
+                .linkedLibrary("hvf"),
             ]
         ),
     ] + binaries + siloDirect

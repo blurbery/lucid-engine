@@ -28,6 +28,7 @@ Only AC-3 and E-AC-3 can pass through to a receiver. TrueHD and DTS are decoded 
 | Streaming | HLS, DASH, HTTP, HTTPS, RTMP, RTSP, RTP, UDP, TCP and FTP |
 | Your own source | mpv's `mpv_stream_cb_add_ro`, to supply the bytes yourself |
 | Subtitles | SRT, ASS/SSA, WebVTT, PGS, VobSub, DVB, MP4 timed text and CEA-608 |
+| Chinese subtitles | Drawn in PingFang on iOS and tvOS 18.4 and later. On 18.0 to 18.3, characters no Japanese or Korean font has show as boxes. Since 0.5.3 |
 
 ## Not included
 

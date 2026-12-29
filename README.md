@@ -64,13 +64,13 @@ The package resolves for iOS 14 and tvOS 14, but the `avfoundation` video output
 ## Quick start
 
 <!-- BEGIN GENERATED: release -->
-The current release is **0.5.2**:
+The current release is **0.5.3**:
 
 ```swift
-.package(url: "https://github.com/blurbery/lucid-engine", exact: "0.5.2")
+.package(url: "https://github.com/blurbery/lucid-engine", exact: "0.5.3")
 ```
 
-It is built from [`blurbery/vivid` at `5544023`](https://github.com/blurbery/vivid/tree/554402301db2c1086da6646b457e85abbf95fe89/engine).
+It is built from [`blurbery/vivid` at `0820d24`](https://github.com/blurbery/vivid/tree/0820d24fddd4f5f861d5c688bb137095e951c9c5/engine).
 <!-- END GENERATED: release -->
 
 1. Add the package with the line above, and add the `LucidEngine` product to your app target.

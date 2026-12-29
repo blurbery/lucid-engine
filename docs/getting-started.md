@@ -10,6 +10,7 @@ Copy it into your app and change it as you need.
 3. Set `EXCLUDED_ARCHS[sdk=iphonesimulator*]` and `EXCLUDED_ARCHS[sdk=appletvsimulator*]` to `x86_64`.
 4. For sound in the background, add `audio` to `UIBackgroundModes`.
 5. For servers on the local network, add `NSLocalNetworkUsageDescription`.
+6. If your app runs on anything before iOS or tvOS 18.4, add `-weak-lhvf` to Other Linker Flags. `libhvf` is new in 18.4, and a strong link stops the app from launching on earlier versions.
 
 Then `import Libmpv`. It has the whole of mpv's C API.
 
